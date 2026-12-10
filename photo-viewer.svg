@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="26" fill="#1b2b45"/>
+  <path d="M14 46 V27 Q14 15 26 15 H48" fill="none" stroke="#ffffff" stroke-width="7.5"/>
+  <path d="M114 82 V101 Q114 113 102 113 H80" fill="none" stroke="#12afa4" stroke-width="7.5"/>
+  <path d="M70.25 55.17 L76.50 66.00 L90.02 42.59 A35 35 0 0 0 56.73 31.76 Z" fill="#12afa4"/>
+  <path d="M76.50 66.00 L70.25 76.83 L97.28 76.83 A35 35 0 0 0 90.02 42.59 Z" fill="#ffffff"/>
+  <path d="M70.25 76.83 L57.75 76.83 L71.27 100.24 A35 35 0 0 0 97.28 76.83 Z" fill="#ffffff"/>
+  <path d="M57.75 76.83 L51.50 66.00 L37.98 89.41 A35 35 0 0 0 71.27 100.24 Z" fill="#ffffff"/>
+  <path d="M51.50 66.00 L57.75 55.17 L30.72 55.17 A35 35 0 0 0 37.98 89.41 Z" fill="#ffffff"/>
+  <path d="M57.75 55.17 L70.25 55.17 L56.73 31.76 A35 35 0 0 0 30.72 55.17 Z" fill="#ffffff"/>
+  <path d="M70.25 55.17 L56.73 31.76 M76.50 66.00 L90.02 42.59 M70.25 76.83 L97.28 76.83 M57.75 76.83 L71.27 100.24 M51.50 66.00 L37.98 89.41 M57.75 55.17 L30.72 55.17" fill="none" stroke="#1b2b45" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M70.25 55.17 L76.50 66.00 L70.25 76.83 L57.75 76.83 L51.50 66.00 L57.75 55.17Z" fill="#1b2b45" stroke="#1b2b45" stroke-width="3.6" stroke-linejoin="round"/>
+</svg>
