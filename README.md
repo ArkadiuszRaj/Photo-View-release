@@ -138,7 +138,8 @@ too, `src/view-shell/docs/manifest-interfejsu.md`.
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl). GPL-3.0 (`LICENSE`).
-
-The packages hold ciq-worker with LibRaw (LGPL-2.1): the corresponding source of the whole program is given on request to the author (https://github.com/ArkadiuszRaj) — the licences of these libraries ask for it.
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences (Node.js, fastify, React; ciq-worker's OpenCV, giflib,
+nlohmann/json and LibRaw, used under the CDDL-1.0): its THIRD-PARTY-NOTICES.
 
