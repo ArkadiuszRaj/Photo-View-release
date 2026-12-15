@@ -28,6 +28,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Photo-V
 | any Linux | `photo-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
 | macOS (Apple silicon) | `photo-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
 
+The manual as PDF:
+[Photo-View-manual.pdf](https://github.com/ArkadiuszRaj/Photo-View-release/releases/latest/download/Photo-View-manual.pdf),
+[Photo-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/Photo-View-release/releases/latest/download/Photo-View-podrecznik.pdf).
+
 ## Updates
 
 Photo View looks for a newer release by itself and offers it at the bottom right: **Upgrade** fetches it, checks it against the SHA-256 of the release and installs it, **Start the new version** opens the same files in it. **Later** and **Skip this version** keep it as it is. The server fetches it, not the browser (it is not in the browser's downloads). On Windows the installer can replace the files only once the application is closed, so right after the fetch it closes (its other windows too, asked if open), runs `setup.exe /S` and opens the new version; its steps in `%LOCALAPPDATA%\photo-viewer\photo-viewer-upgrade.log`.
@@ -47,7 +51,7 @@ The window and every command: the manual, docs/manual.md (Polish:
 docs/podrecznik.md), also in the program (Help › Manual, F1). The window
 speaks English or Polish (View › Language; at first the browser's language). It is laid out by the interface manifest of the family (View-Shell's `docs/manifest-interfejsu.md`, 2.1):
 
-!Photo View: the Library
+![Photo View: the Library](img/window.png)
 
 - the **menu bar**: File, Edit, View, Help; every command in a menu with its key, a greyed one
   with its reason; the **toolbar** under it: open, save · undo, redo · zoom in, zoom out, fit, 1:1,
@@ -110,7 +114,7 @@ speaks English or Polish (View › Language; at first the browser's language). I
   ciq-worker's `curve` uses (as the point curve of Camera Raw behaves), so the preview matches the graph
 - **File › Export…**: the photo developed at full size, for the screen (longer side in px) or for
   a print (cm at a DPI, written into the file), JPEG with a quality or TIFF 8/16 bit,
-  sRGB or Adobe RGB (its ICC profile embedded), output sharpening for screen, matte or
+  sRGB, Adobe RGB, Display P3 or (TIFF 16 bit) ProPhoto RGB (its ICC profile embedded; JPEG 4:4:4 if chosen), output sharpening for screen, matte or
   glossy paper; into a folder, a new name when the file is there
 - **File › Add photos…**: the photo files of a folder (and its subfolders) that are not in the catalog
   yet, added in place (the files stay where they are): under the root folder of the catalog
